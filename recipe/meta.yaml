@@ -3,7 +3,7 @@
 
 package:
   name: r-polycub
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 141c72027dbfc3b3c653f1c2efc5b234831fad9dd3139587f457b8337f89f42c
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
